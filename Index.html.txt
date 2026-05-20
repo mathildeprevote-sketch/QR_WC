@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Toilettes</title>
+
+  <style>
+    body{
+      margin:0;
+      background:#111;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+      overflow:hidden;
+    }
+
+    img{
+      max-width:100%;
+      max-height:100%;
+      object-fit:contain;
+    }
+  </style>
+</head>
+
+<body>
+
+<img id="image">
+
+<script>
+
+const images = [
+  "https://drive.google.com/thumbnail?id=1GDkxtPY-1NF0DXOkFbJZJj4lYzG0qqm7&sz=w2000",
+  "https://drive.google.com/thumbnail?id=1ne-suKKcgqM1BA439tEgkX0v66b04cDl&sz=w2000",
+  "https://drive.google.com/thumbnail?id=1R8MBez_o1T9JasmZaaj9IDUr8dcTyFKG&sz=w2000",
+  "https://drive.google.com/thumbnail?id=14pmloPOGvPCJ-OyStmvInIrnoGqvYE42&sz=w2000",
+  "https://drive.google.com/thumbnail?id=18VnX6cfFBXh3wehV-5qY_ZHU2FnVBKAe&sz=w2000",
+  "https://drive.google.com/thumbnail?id=1p2MLLzCk_l4HwzK0EDAgu9XeqOeZQQ0H&sz=w2000",
+  "https://drive.google.com/thumbnail?id=1Fz-WXVhRHsZ78FUsjaBoz2JCPNPGnVjq&sz=w2000",
+  "https://drive.google.com/thumbnail?id=1OMdG34y5qQrW9zJC7rQOr50Js7vZFuTG&sz=w2000",
+  "https://drive.google.com/thumbnail?id=1ynwmByd2xgQXJriTUGp8y0uaKkeVJPPj&sz=w2000",
+  "https://drive.google.com/thumbnail?id=1F_84YjxgVfZpZcSsIWiJ-GQvycorwkdx&sz=w2000",
+  "https://drive.google.com/thumbnail?id=1Czz7IoyAkQizj2avX2UUk1zkIj33A9HT&sz=w2000",
+  "https://drive.google.com/thumbnail?id=1k2vV5JrXEvzC6OSd8ojW_PkVFiCyvXW8&sz=w2000",
+  "https://drive.google.com/thumbnail?id=1UudrjGvUvS3ton2gwCS4jZ8eXIsW78FH&sz=w2000",
+  "https://drive.google.com/thumbnail?id=1Z1JytdzR30BqfWbUndW3RnyJgkCoQWcS&sz=w2000",
+  "https://drive.google.com/thumbnail?id=12AOGs32BAoF6G-vG1h59mKmYnqEHgnoQ&sz=w2000",
+  "https://drive.google.com/thumbnail?id=1LXSWoK2HKdZ7D8S0lWWS29tntf8TEy3E&sz=w2000",
+  "https://drive.google.com/thumbnail?id=1rqLMH3VhUL9Ntn-8vk7TNgOc0UUNvfcA&sz=w2000",
+  "https://drive.google.com/thumbnail?id=1-Gnw18IgG6eOqB3TRfOjcm_0sn2sXmRr&sz=w2000",
+  "https://drive.google.com/thumbnail?id=18HC4EVko4kD4AtyBBMG5zHW5pUNLNnZT&sz=w2000",
+  "https://drive.google.com/thumbnail?id=1dMaFBggKcoa8lfOAwb5KtSOrbLCZB9xx&sz=w2000",
+  "https://drive.google.com/thumbnail?id=1UACO2th8kVdte69X1sjPOzek9kWbQvMd&sz=w2000"
+];
+
+// image aléatoire
+const random = images[Math.floor(Math.random() * images.length)];
+
+document.getElementById("image").src = random;
+
+</script>
+
+</body>
+</html>
